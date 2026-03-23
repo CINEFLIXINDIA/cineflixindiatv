@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "985932986080",
+    "project_id": "cineflix-tv-acc87",
+    "storage_bucket": "cineflix-tv-acc87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985932986080:android:b9f27db8b103b27ab10285",
+        "android_client_info": {
+          "package_name": "com.cineflix.tv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "985932986080-ql4u060jom6f11u0hc84gv24s6td8ede.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cineflix.tv",
+            "certificate_hash": "dba16490ceb69cd10b28c6080190e2ebe729544f"
+          }
+        },
+        {
+          "client_id": "985932986080-rdeo4pr6fh9uf0q5jcuvnphltd8l1og3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cineflix.tv",
+            "certificate_hash": "fcb93ca33d24cda1e93e2658f5cf82d16cfa31bc"
+          }
+        },
+        {
+          "client_id": "985932986080-9tirhut7ir6mp200c23tgn48b74auj75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArNY5yRs2r4iCgwsJ9OksWDnDSHpeWTNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "985932986080-9tirhut7ir6mp200c23tgn48b74auj75.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
